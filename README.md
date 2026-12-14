@@ -38,5 +38,11 @@ End-to-end Exploratory Data Analysis, compensation disparity analysis, and leak-
 
 ---
 
+## Dataset
+- **Source:** Texas Tribune Government Salaries Explorer (Texas State Comptroller public payroll records, 149,481 rows × 21 columns).
+- **Download:** [salary.zip](https://d3ilbtxij3aepc.cloudfront.net/projects/CDS-Capstone-Projects/salary.zip) *(excluded from repo due to 44 MB file size)*.
+
+---
+
 ## Tech Stack
 `Python` · `pandas` · `NumPy` · `scikit-learn` (`Pipeline`, `ColumnTransformer`, `TargetEncoder`, `GroupShuffleSplit`, `GroupKFold`, `GridSearchCV`, `HistGradientBoostingRegressor`, `Ridge`, `permutation_importance`) · `matplotlib`
